@@ -1,5 +1,4 @@
 # library-management-system
-Library Management System using Python, Flask and MySQL
 
 A database-driven library management system built with Python, Flask and MySQL.
 
