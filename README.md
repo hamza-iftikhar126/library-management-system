@@ -26,6 +26,11 @@ A database-driven library management system built with Python, Flask and MySQL.
 3. Members
 4. Book Issue Records
 
+## Project Structure
+- `database.sql`: database tables and data
+- `dashboard.py`: analytics dashboard
+- `screenshots/`: query results and dashboard images
+
 ## How to Run
 1. Install Python and XAMPP, then start MySQL
 2. Import the SQL file into phpMyAdmin
